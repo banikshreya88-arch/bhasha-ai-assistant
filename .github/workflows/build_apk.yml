@@ -27,7 +27,7 @@ jobs:
           cache: true
 
       - name: Create missing Android platform files if needed
-        run: flutter create . --platforms=android
+        run: flutter create . --platforms=android --project-name bhasha_ai_assistant
 
       - name: Get Flutter dependencies
         run: flutter pub get
@@ -43,4 +43,3 @@ jobs:
         with:
           name: app-debug-apk
           path: build/app/outputs/flutter-apk/app-debug.apk
-
